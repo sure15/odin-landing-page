@@ -1,0 +1,171 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  display: flex;
+  background-color: #1f2937;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 150px;
+}
+
+.header-logo {
+  font-size: 24px;
+  color: #f9faf8;
+}
+
+.header-links {
+  color: #e5e7eb;
+  font-size: 18px;
+}
+
+.header-links ul {
+  display: flex;
+  gap: 10px;
+}
+
+.hero {
+  display: flex;
+  padding: 50px 150px;
+  background-color: #1f2937;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.hero-left {
+  flex: 1 1 300px;
+}
+
+.hero-title {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+  line-height: 90%;
+}
+
+.hero-description {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+.hero-button {
+  background-color: #3882f6;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 8px;
+  color: #e5e7eb;
+}
+
+.hero-right {
+  flex: 1 1 300px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.random {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 150px;
+}
+
+.random-title {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
+  margin: 15px 0 30px;
+}
+
+.random-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.random-content li {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.random-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+}
+
+.quote {
+  background-color: #e5e7eb;
+  padding: 50px 150px;
+}
+
+.quote-content {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.quote-author {
+  text-align: right;
+  font-weight: 900;
+}
+
+.call-to-action {
+  margin: 50px 100px;
+  padding: 30px 50px;
+  border-radius: 8px;
+  display: flex;
+  background-color: #3882f6;
+  color: #f9faf8;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.call-to-action-title {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.call-to-action-content {
+  font-weight: 300;
+}
+
+.call-to-action-button {
+  border: 2px solid #f9faf8; /* 边框宽度、样式、颜色 */
+  background-color: #3882f6;
+  color: #f9faf8;
+  padding: 5px 20px;
+  border-radius: 5px;
+}
+
+.footer {
+  background-color: #1f2937;
+  padding: 10px 150px;
+  color: #f9faf8;
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
+  color: #555;
+}
+
+a:hover {
+  text-decoration: underline;
+}
